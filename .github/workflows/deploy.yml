@@ -19,6 +19,6 @@ jobs:
             set -e
             cd /opt/filmoteka-front
             git pull origin main
-            cd /opt/filmotekaapi
+            cd /opt/filmoteka
             docker compose build --no-cache frontend
             docker compose up -d frontend
