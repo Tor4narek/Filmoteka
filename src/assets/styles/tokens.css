@@ -1,0 +1,84 @@
+:root {
+  /* Colors */
+  --color-bg:              #1a0e08;
+  --color-accent:          #d4a24c;
+  --color-btn-text:        #15110a;
+  --color-text-primary:    #f4ecdc;
+  --color-text-secondary:  #cfc6b2;
+  --color-text-muted:      #d4d4d4;
+  --color-text-disabled:   #525252;
+  --color-text-label:      #8b8475;  /* grey/50 — метки в панели деталей */
+  --color-surface-glass:   rgba(244, 236, 220, 0.06);
+  --color-surface-glass-10: rgba(244, 236, 220, 0.10);
+  --color-border:          rgba(244, 236, 220, 0.30);
+  --color-overlay-dark:    rgba(14, 13, 11, 0.78);
+  --color-overlay-gradient: rgba(14, 13, 11, 0.75);
+  --color-card-from:       rgb(26, 42, 58);
+  --color-card-to:         rgb(7, 13, 26);
+
+  /* Typography */
+  --font-display: 'Playfair Display', serif;  /* logo only */
+  --font-heading: 'Merriweather', Georgia, serif; /* H1–H3 headings */
+  --font-body:    'Inter', sans-serif;
+
+  --fw-regular:   400;
+  --fw-medium:    500;
+  --fw-semibold:  600;
+
+  --fs-xs:   0.75rem;   /* 12px */
+  --fs-sm:   0.8125rem; /* 13px */
+  --fs-base: 0.875rem;  /* 14px */
+  --fs-btn:  0.9375rem; /* 15px */
+  --fs-lg:   1.125rem;  /* 18px */
+  --fs-xl:   1.25rem;   /* 20px */
+  --fs-2xl:  1.5rem;    /* 24px */
+  --fs-3xl:  1.875rem;  /* 30px */
+  --fs-4xl:  2rem;      /* 32px */
+  --fs-display: 1.95rem; /* 31.2px — logo */
+
+  --lh-tight:  1;
+  --lh-normal: 1.5;
+  --lh-loose:  1.6;
+
+  /* Spacing */
+  --sp-1:  0.25rem;
+  --sp-2:  0.5rem;
+  --sp-3:  0.75rem;
+  --sp-4:  1rem;
+  --sp-5:  1.25rem;
+  --sp-6:  1.5rem;
+  --sp-8:  2rem;
+  --sp-10: 2.5rem;
+  --sp-12: 3rem;
+  --sp-16: 4rem;
+  --sp-20: 5rem;
+
+  --page-padding-x: 2.5rem;      /* 40px */
+  --page-padding-x-sm: 1rem;     /* 16px */
+  --container-max: 90rem;        /* 1440px */
+
+  /* Radii */
+  --radius-sm:   0.25rem;  /* 4px  — checkbox */
+  --radius-md:   0.75rem;  /* 12px — buttons, inputs */
+  --radius-lg:   1rem;     /* 16px — cards */
+  --radius-pill: 999px;
+
+  /* Sizes */
+  --btn-height:    3.25rem; /* 52px */
+  --btn-height-sm: 2.25rem; /* 36px */
+  --header-height: 5rem;    /* 80px */
+  --header-height-sm: 4.75rem; /* 76px */
+  --aside-width: 18rem;     /* 288px */
+
+  /* Shadows */
+  --shadow-card: 0 4px 24px rgba(0, 0, 0, 0.4);
+
+  /* Transitions */
+  --transition: 0.2s ease;
+
+  /* Breakpoints (for reference in JS) */
+  --bp-sm: 480px;
+  --bp-md: 768px;
+  --bp-lg: 1024px;
+  --bp-xl: 1280px;
+}

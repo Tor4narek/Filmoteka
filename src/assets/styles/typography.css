@@ -1,0 +1,72 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Merriweather:wght@400;500;600;700&family=Playfair+Display:wght@400&display=swap');
+
+.text-display {
+  font-family: var(--font-display);
+  font-weight: var(--fw-regular);
+  font-size: var(--fs-display);
+  line-height: var(--lh-tight);
+}
+
+.text-h1 {
+  font-family: var(--font-heading);
+  font-weight: var(--fw-semibold);
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  line-height: var(--lh-tight);
+  letter-spacing: -0.02em;
+}
+
+.text-h1-sub {
+  font-family: var(--font-heading);
+  font-weight: var(--fw-semibold);
+  font-size: clamp(1.5rem, 3vw, 2.25rem);
+  line-height: var(--lh-tight);
+}
+
+.text-h2 {
+  font-family: var(--font-heading);
+  font-weight: var(--fw-semibold);
+  font-size: clamp(1.25rem, 2.5vw, 1.75rem);
+  line-height: var(--lh-tight);
+  letter-spacing: -0.14px;
+}
+
+.text-h3 {
+  font-family: var(--font-heading);
+  font-weight: var(--fw-semibold);
+  font-size: clamp(1rem, 2vw, 1.375rem);
+  line-height: var(--lh-tight);
+}
+
+.text-h4 {
+  font-family: var(--font-body);
+  font-weight: var(--fw-medium);
+  font-size: var(--fs-base);
+  line-height: var(--lh-normal);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--color-text-secondary);
+}
+
+.text-body {
+  font-size: var(--fs-base);
+  line-height: var(--lh-loose);
+  color: var(--color-text-secondary);
+}
+
+.text-nav {
+  font-weight: var(--fw-medium);
+  font-size: var(--fs-base);
+  line-height: var(--lh-normal);
+}
+
+.text-btn {
+  font-weight: var(--fw-semibold);
+  font-size: var(--fs-btn);
+  line-height: var(--lh-tight);
+}
+
+.text-badge {
+  font-weight: var(--fw-semibold);
+  font-size: var(--fs-xs);
+  line-height: var(--fs-lg);
+}
